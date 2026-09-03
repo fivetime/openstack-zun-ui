@@ -5,11 +5,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zun-ui VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
-"POT-Creation-Date: 2026-06-24 10:49+0000\n"
+"POT-Creation-Date: 2026-08-31 08:47+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-06-01 02:08+0000\n"
+"PO-Revision-Date: 2026-08-31 09:58+0000\n"
 "Last-Translator: Ivan Anfimov <lazekteam@gmail.com>\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -112,16 +112,16 @@ msgid "CPU Used"
 msgstr "Использовано CPU"
 
 msgid "Capsule"
-msgstr "Капсула"
+msgid_plural "Capsules"
+msgstr[0] "Капсула"
+msgstr[1] "Капсулы"
+msgstr[2] "Капсулы"
 
 msgid "Capsule ID"
 msgstr "ID капсулы"
 
 msgid "Capsule Version ID"
 msgstr "ID версии капсулы"
-
-msgid "Capsules"
-msgstr "Капсулы"
 
 #, python-format
 msgid ""
@@ -177,7 +177,10 @@ msgid "Console"
 msgstr "Консоль"
 
 msgid "Container"
-msgstr "Контейнер"
+msgid_plural "Containers"
+msgstr[0] "Контейнер"
+msgstr[1] "Контейнеры"
+msgstr[2] "Контейнеры"
 
 #, python-format
 msgid "Container %s was successfully created."
@@ -197,11 +200,11 @@ msgstr "Контейнер %s успешно перезапущен."
 
 #, python-format
 msgid "Container %s was successfully started."
-msgstr "Контейнер %s успешно запущен."
+msgstr "Контейнер %s был успешно запущен."
 
 #, python-format
-msgid "Container %s was successfully stoped."
-msgstr "Контейнер %s успешно остановлен."
+msgid "Container %s was successfully stopped."
+msgstr "Контейнер %s был успешно остановлен."
 
 #, python-format
 msgid "Container %s was successfully unpaused."
@@ -209,7 +212,7 @@ msgstr "Контейнер %s успешно снят с паузы."
 
 #, python-format
 msgid "Container %s was successfully updated."
-msgstr "Контейнер %s успешно обновлён."
+msgstr "Контейнер %s был успешно обновлен."
 
 msgid "Container Name"
 msgstr "Имя контейнера"
@@ -350,7 +353,7 @@ msgid "Enable Interactive Mode"
 msgstr "Включить интерактивный режим"
 
 msgid "Enable auto heal"
-msgstr "Включить автоматическое востановление"
+msgstr "Включить автоматическое восстановление"
 
 msgid "Enable interactive mode"
 msgstr "Включить интерактивный режим"
@@ -393,7 +396,7 @@ msgid ""
 "    no scheduler hint definitions in the left column. Please set key that "
 "included in labels."
 msgstr ""
-"На настоящий момент доступен только фильтр меток. По-этому\n"
+"На настоящий момент доступен только фильтр меток. Поэтому\n"
 "    в левой колонке нет определений подсказок планировщика. Пожалуйста, "
 "определите ключ, который включён в метки."
 
@@ -401,19 +404,19 @@ msgid "Glance"
 msgstr "Glance"
 
 msgid "Glance: Pull the image from Glance."
-msgstr "Glance: агружать образы с Glance."
+msgstr "Glance: загружать образы с Glance."
 
 msgid "Host"
-msgstr "Хост"
+msgid_plural "Hosts"
+msgstr[0] "Хост"
+msgstr[1] "Хосты"
+msgstr[2] "Хосты"
 
 msgid "Host ID"
 msgstr "ID хоста"
 
 msgid "Hostname"
 msgstr "Имя хоста"
-
-msgid "Hosts"
-msgstr "Узлы"
 
 msgid "ID"
 msgstr "ID"
@@ -435,7 +438,10 @@ msgid ""
 msgstr "При отсутствии: образ будет загружен только если его ещё нет на узле."
 
 msgid "Image"
-msgstr "Образ"
+msgid_plural "Images"
+msgstr[0] "Образ"
+msgstr[1] "Образы"
+msgstr[2] "Образы"
 
 #, python-format
 msgid "Image %s was successfully pulled."
@@ -451,9 +457,6 @@ msgstr "ID образа"
 #, fuzzy
 msgid "Image Pull Policy"
 msgstr "Политика загрузки образа"
-
-msgid "Images"
-msgstr "Образы"
 
 msgid ""
 "In this dialog, specify the security groups for the container.\n"
@@ -576,7 +579,7 @@ msgid "Never"
 msgstr "Никогда"
 
 msgid "Never: never pull the image."
-msgstr "Никогда: нкогда не загружать образ."
+msgstr "Никогда: никогда не загружать образ."
 
 msgid "New Cinder Volume"
 msgstr "Новый том Cinder"
@@ -805,7 +808,7 @@ msgid ""
 msgstr ""
 "Сигнал, который нужно отправить контейнеру: целое число, или строка (напр. "
 "SIGINT).\n"
-"  Если не задано, то по умолчанию будет отправлен сигнал SIGINT и контейнер "
+"  Если не задано, то по умолчанию будет отправлен сигнал SIGKILL и контейнер "
 "завершит работу.\n"
 "  Список доступных сигналов зависит от платформы.\n"
 "  Префикс 'SIG' можно опустить."
@@ -947,10 +950,10 @@ msgid "The volumes are mounted into the container."
 msgstr "Тома подключены к контейнеру."
 
 msgid "The working directory for commands to run in."
-msgstr "Рабочий калалог для выполнения команд."
+msgstr "Рабочий каталог для выполнения команд."
 
 msgid "The working directory needs to be an absolute path."
-msgstr "Рабочий калалог должен быть в виде абсолютного пути."
+msgstr "Рабочий каталог должен быть в виде абсолютного пути."
 
 msgid "This step allows you to add scheduler hints to your container."
 msgstr ""
@@ -1034,8 +1037,20 @@ msgstr[0] "Не удалось удалить образ: %s."
 msgstr[1] "Не удалось удалить образы: %s."
 msgstr[2] "Не удалось удалить образы: %s."
 
+#, python-format
+msgid "Unable to delete the Capsule with ID: %(id)s"
+msgstr "Не удалось удалить капсулу с ID: %(id)s"
+
+#, python-format
+msgid "Unable to delete the Container with ID: %(id)s"
+msgstr "Не удалось удалить контейнер с ID: %(id)s"
+
 msgid "Unable to delete the Containers."
 msgstr "Не удалось удалить контейнеры."
+
+#, python-format
+msgid "Unable to delete the Image with ID: %(id)s"
+msgstr "Не удалось удалить образ с ID: %(id)s"
 
 #, fuzzy
 msgid "Unable to detach network."
@@ -1095,6 +1110,10 @@ msgstr "Не удалось запустить контейнер."
 
 msgid "Unable to stop Container."
 msgstr "Не удалось остановить контейнер."
+
+#, python-format
+msgid "Unable to stop and delete the Container with ID: %(id)s"
+msgstr "Не удалось остановить и удалить контейнер с ID: %(id)s"
 
 #, fuzzy
 msgid "Unable to unpause of Container."
@@ -1207,14 +1226,14 @@ msgid "Workdir"
 msgstr "Рабочий каталог"
 
 msgid "Working Directory"
-msgstr "Рабочий калалог"
+msgstr "Рабочий каталог"
 
 msgid "Yes"
 msgstr "Да"
 
 #, python-format
 msgid "You are not allowed to delete capsules: %s"
-msgstr "Вам не разрешено удалять капулы: %s"
+msgstr "Вам не разрешено удалять капсулы: %s"
 
 #, python-format
 msgid "You are not allowed to delete container forcely: %s"
@@ -1249,13 +1268,13 @@ msgid_plural ""
 "You have selected \"%s\". Please confirm your selection. Deleted capsules "
 "are not recoverable."
 msgstr[0] ""
-"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление капуслы "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление капсулы "
 "необратимо."
 msgstr[1] ""
-"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление капусл "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление капсул "
 "необратимо."
 msgstr[2] ""
-"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление капусл "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление капсул "
 "необратимо."
 
 #, python-format
@@ -1266,13 +1285,13 @@ msgid_plural ""
 "You have selected \"%s\". Please confirm your selection. Deleted containers "
 "are not recoverable."
 msgstr[0] ""
-"Вы выбрали \"%s\". Пожалуйста подтвердите ваш выбор. Удаление контейнера "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление контейнера "
 "необратимо."
 msgstr[1] ""
-"Вы выбрали \"%s\". Пожалуйста подтвердите ваш выбор. Удаление контейнеров "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление контейнеров "
 "необратимо."
 msgstr[2] ""
-"Вы выбрали \"%s\". Пожалуйста подтвердите ваш выбор. Удаление контейнеров "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Удаление контейнеров "
 "необратимо."
 
 #, python-format
@@ -1300,11 +1319,11 @@ msgid_plural ""
 "You have selected \"%s\". Please confirm your selection. The containers will "
 "be stopped before deleting. Deleted containers are not recoverable."
 msgstr[0] ""
-"Вы выбрали \"%s\". Пожалуйста подтвердите ваш выбор. Контейнер будет "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Контейнер будет "
 "остановлен перед удалением. Удаление контейнера необратимо."
 msgstr[1] ""
-"Вы выбрали \"%s\". Пожалуйста подтвердите ваш выбор. Контейнеры будут "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Контейнеры будут "
 "остановлены перед удалением. Удаление контейнеров необратимо."
 msgstr[2] ""
-"Вы выбрали \"%s\". Пожалуйста подтвердите ваш выбор. Контейнеры будут "
+"Вы выбрали \"%s\". Пожалуйста, подтвердите ваш выбор. Контейнеры будут "
 "остановлены перед удалением. Удаление контейнеров необратимо."
